@@ -9,6 +9,7 @@ description = "Polymarket momentum bot (strategy B: signal/momentum)"
 requires-python = ">=3.11"
 dependencies = [
     "requests>=2.31",
+    "httpx>=0.27",
     "PyYAML>=6.0",
     "python-dotenv>=1.0",
 ]
