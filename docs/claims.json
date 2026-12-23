@@ -24,6 +24,18 @@
       "issue": "שכבת עמלות + עצמאות תפעולית",
       "since": "2026-11-22T07:00:00Z",
       "expires": "2026-11-25T07:00:00Z"
+    },
+    {
+      "agent": "claude",
+      "paths": [
+        "CLAUDE.md",
+        ".claude/**",
+        "requirements.txt",
+        "pyproject.toml"
+      ],
+      "issue": "חיבור Claude Code + תלות httpx חסרה",
+      "since": "2026-12-23T10:39:59Z",
+      "expires": "2026-12-26T10:39:59Z"
     }
   ]
 }
